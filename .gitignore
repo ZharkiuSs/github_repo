@@ -1,0 +1,4 @@
+# never commit secrets or runtime state
+device_keys.json
+*.key
+state/
