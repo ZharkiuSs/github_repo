@@ -1,5 +1,5 @@
 # RSS Capstone — Option 3: Authenticated IoT Telemetry
-
+Student name: Gherghel Eduard-Mihai
 Radio Systems Security lab capstone. The Session 3 IoT gateway trusts the device
 name written inside each JSON reading, so any station can claim to be `sensor-A`.
 This project adds **message authentication**: every reading carries a per-device
